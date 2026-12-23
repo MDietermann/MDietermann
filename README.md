@@ -1,13 +1,12 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Marvin Dietermann
 ==========================================================================================================================================
 
-Software-Developer, Gym-Rat, Web-Developer
+Software-Developer, GameDev, Web-Developer
 ------------------------------------------
 
 I started programming when I was ~14 Years old. From developing static Websites using HTML, CSS and JavaScript over to game-dev, first in Java, then using Unity and C#. My focus changed a couple of years ago to developing CLI-Tools and Database-Management Tools using Rust, C# and C++.
 
 * 🌍  I'm based in Germany
-* ✉️  You can contact me at [marvin.dietermann@hive-brain.de](mailto:marvin.dietermann@hive-brain.de)
 * 🧠  I'm mainly working with Rust
 * 👥  I'm looking to collaborate on everything that helps me learn more!
 
